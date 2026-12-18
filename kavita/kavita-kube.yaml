@@ -15,7 +15,7 @@ spec:
       containers:
         - name: kavita
           hostname: kavita
-          image: jvmilazz0/kavita:0.9.1
+          image: jvmilazz0/kavita:0.9.2
           restartPolicy: unless-stopped
           volumeMounts:
             - mountPath: /kavita/config
