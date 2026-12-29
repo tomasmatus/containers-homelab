@@ -5,6 +5,16 @@ metadata:
   name: caddyfile-config
 data:
   Caddyfile: |
+    # Wildcard cert, this will be used for any {DOMAIN}.kanbaru.tomatus.cz
+    # https://caddyserver.com/docs/caddyfile/patterns#wildcard-certificates
+    *.kanbaru.tomatus.cz {
+      tls {env.CLOUDFLARE_EMAIL} {
+        dns cloudflare {env.CLOUDFLARE_API_TOKEN}
+      }
+
+      respond "TODO a landing page... nothing to see here now :)"
+    }
+
     http://kavita.kanbaru.home {
       encode gzip
       reverse_proxy /* kavita:5000 {
