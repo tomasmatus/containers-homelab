@@ -22,6 +22,19 @@ spec:
               name: caddy_data
             - mountPath: /etc/caddy
               name: caddyfile_config
+          env:
+            - name: ACME_AGREE
+              value: true
+            - name: CLOUDFLARE_API_TOKEN
+              valueFrom:
+                secretKeyRef:
+                  name: homelab-secrets
+                  key: CLOUDFLARE_API_TOKEN
+            - name: CLOUDFLARE_EMAIL
+              valueFrom:
+                secretKeyRef:
+                  name: homelab-secrets
+                  key: CLOUDFLARE_EMAIL
           ports:
             - containerPort: 80
               hostPort: 8080
