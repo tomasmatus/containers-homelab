@@ -8,8 +8,9 @@ data:
     module.exports = {
       platform: "github",
       gitAuthor: "Renovate Bot Tom <renovate-bot@tomatus.cz>",
-      onboardingConfigFileName: "renovate.json",
+      onboardingConfigFileName: "renovate.json5",
       repositories: [
+        "tomasmatus/containers",
         "tomasmatus/containers-homelab",
       ],
     };
