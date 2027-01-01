@@ -15,7 +15,7 @@ spec:
       initContainers:
         - name: renovate
           hostname: renovate
-          image: ghcr.io/renovatebot/renovate:45.53.0
+          image: ghcr.io/renovatebot/renovate:45.61.0
           volumeMounts:
             - mountPath: /usr/src/app
               name: renovate_conf
